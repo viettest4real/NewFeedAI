@@ -1,0 +1,167 @@
+# ==============================================================================
+# daily-radar Declarative Source Configuration
+# Every source can be toggled individually with `enabled: true` or `enabled: false`.
+# ==============================================================================
+
+settings:
+  max_age_hours: 36
+  summary_max_chars: 200
+  request_timeout_sec: 15
+  seen_retention_days: 7
+
+categories:
+  # ----------------------------------------------------------------------------
+  # 1. Hanoi Game & IT Jobs
+  # ----------------------------------------------------------------------------
+  game_job_hanoi:
+    display_name: "Việc làm IT/Game tại Hà Nội"
+    sources:
+      - name: "LinkedIn Jobs (Hanoi Game/Unity)"
+        type: "linkedin_jobs"
+        enabled: true
+        keywords:
+          - "Unity"
+          - "Game Developer"
+          - "C++ Game"
+        location: "Hanoi, Vietnam"
+        time_filter: "r86400" # Past 24 hours
+        max_items_per_keyword: 8
+
+      - name: "TopDev Jobs (Hanoi Game/Unity)"
+        type: "topdev_jobs"
+        enabled: true
+        url: "https://api.topdev.vn/td/v2/jobs"
+        keywords:
+          - "unity"
+          - "game"
+          - "unreal"
+          - "c++"
+          - "c#"
+        location_keywords:
+          - "ha noi"
+          - "hà nội"
+          - "hanoi"
+        max_items: 10
+
+      # Replace the placeholder URL with your personal Google Alerts RSS feed URL.
+      # See README.md for step-by-step instructions on creating Google Alerts RSS feeds.
+      - name: "Google Alerts (Hanoi Unity/Game Jobs)"
+        type: "rss"
+        enabled: false
+        url: "https://www.google.com/alerts/feeds/<YOUR_USER_ID>/<YOUR_ALERT_ID>"
+        max_items: 10
+
+      # Optional: Reads job alert emails from ITviec / TopCV via Gmail IMAP.
+      # Requires GMAIL_ADDRESS and GMAIL_APP_PASSWORD in .env or GitHub Secrets.
+      - name: "Gmail IMAP (ITviec / TopCV Alerts)"
+        type: "gmail_imap"
+        enabled: false
+        imap_host: "imap.gmail.com"
+        imap_port: 993
+        senders:
+          - "itviec.com"
+          - "topcv.vn"
+        lookback_days: 1
+        max_items: 10
+
+  # ----------------------------------------------------------------------------
+  # 2. AI News, Research Papers & Rising Repositories
+  # ----------------------------------------------------------------------------
+  ai_news:
+    display_name: "Tin AI mới nhất & Repo nổi bật"
+    sources:
+      - name: "Hugging Face Daily Papers"
+        type: "hf_daily_papers"
+        enabled: true
+        url: "https://huggingface.co/api/daily_papers"
+        min_score: 10
+        max_items: 12
+
+      - name: "GitHub Trending (Daily)"
+        type: "github_trending"
+        enabled: true
+        url: "https://github.com/trending?since=daily"
+        min_score: 25
+        max_items: 12
+
+      - name: "GitHub Rising Topics (AI Agents / Unity / MCP)"
+        type: "github_search"
+        enabled: true
+        topics:
+          - "ai-agents"
+          - "unity"
+          - "mcp"
+        min_stars: 15
+        pushed_within_days: 7
+        max_items_per_topic: 5
+
+      - name: "Hacker News (Frontpage >= 100 pts)"
+        type: "rss"
+        enabled: true
+        url: "https://hnrss.org/frontpage?points=100"
+        min_score: 100
+        max_items: 15
+
+      - name: "Reddit r/LocalLLaMA (Daily Top)"
+        type: "rss"
+        enabled: true
+        url: "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+        user_agent: "windows:daily-radar:v1.0 (by /u/daily_radar_reader)"
+        max_items: 8
+
+      - name: "Reddit r/MachineLearning (Daily Top)"
+        type: "rss"
+        enabled: true
+        url: "https://www.reddit.com/r/MachineLearning/top/.rss?t=day"
+        user_agent: "windows:daily-radar:v1.0 (by /u/daily_radar_reader)"
+        max_items: 8
+
+      - name: "Reddit r/Unity3D (Daily Top)"
+        type: "rss"
+        enabled: true
+        url: "https://www.reddit.com/r/Unity3D/top/.rss?t=day"
+        user_agent: "windows:daily-radar:v1.0 (by /u/daily_radar_reader)"
+        max_items: 8
+
+      - name: "Reddit r/gamedev (Daily Top)"
+        type: "rss"
+        enabled: true
+        url: "https://www.reddit.com/r/gamedev/top/.rss?t=day"
+        user_agent: "windows:daily-radar:v1.0 (by /u/daily_radar_reader)"
+        max_items: 8
+
+  # ----------------------------------------------------------------------------
+  # 3. Tech Breakthroughs & Game Tech
+  # ----------------------------------------------------------------------------
+  tech_breakthrough:
+    display_name: "Đột phá công nghệ & Game Tech"
+    sources:
+      - name: "80 Level (Game Art & Tech)"
+        type: "rss"
+        enabled: true
+        url: "https://80.lv/feed"
+        max_items: 10
+
+      - name: "Game Developer"
+        type: "rss"
+        enabled: true
+        url: "https://www.gamedeveloper.com/rss.xml"
+        max_items: 10
+
+      - name: "MIT Technology Review"
+        type: "rss"
+        enabled: true
+        url: "https://www.technologyreview.com/feed/"
+        max_items: 10
+
+      - name: "Ars Technica"
+        type: "rss"
+        enabled: true
+        url: "https://feeds.arstechnica.com/arstechnica/index"
+        max_items: 10
+
+      - name: "Product Hunt"
+        type: "rss"
+        enabled: true
+        url: "https://www.producthunt.com/feed"
+        max_items: 10

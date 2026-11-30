@@ -3,10 +3,10 @@
 > **Cài đặt tự động trên Windows chỉ bằng 1 dòng lệnh PowerShell:**
 >
 > ```powershell
-> irm https://raw.githubusercontent.com/<OWNER>/<REPO>/main/install.ps1 | iex
+> irm https://raw.githubusercontent.com/viettest4real/NewFeedAI/main/install.ps1 | iex
 > ```
 >
-> *(Sau khi push/fork repo này lên GitHub cá nhân, hãy thay `<OWNER>/<REPO>` bằng tên tài khoản và tên repository của bạn — ví dụ `nguyenvana/daily-radar` — trong lệnh trên và trong dòng `$DefaultRepoUrl` ở đầu file `install.ps1`.)*
+> *(Nếu bạn fork repo sang tài khoản khác, hãy thay `viettest4real/NewFeedAI` bằng `<OWNER>/<REPO>` của bạn trong lệnh trên và trong biến `$DefaultRepoUrl` ở đầu file `install.ps1`.)*
 >
 > **Hoặc nếu bạn đã tải/clone mã nguồn về máy:**
 >
@@ -18,7 +18,7 @@
 
 ## ✨ Tính năng nổi bật
 
-- **Chi phí 0đ hoàn toàn:** Dùng Google Gemini Free Tier (`gemini-2.5-flash`), tự động dự phòng sang Groq / OpenRouter `:free` khi chạm giới hạn, chạy tự động qua GitHub Actions hoặc Windows Task Scheduler.
+- **Chi phí 0đ hoàn toàn:** Dùng Google Gemini Free Tier (`gemini-3.8-flash`), tự động dự phòng sang Groq / OpenRouter `:free` khi chạm giới hạn, chạy tự động qua GitHub Actions hoặc Windows Task Scheduler.
 - **Nhẹ & tối ưu token:** Không dùng database hay framework nặng; lọc trùng URL trong 7 ngày (`data/seen_items.json`), lọc điểm tối thiểu và cắt tóm tắt còn tối đa 200 ký tự trước khi gom **toàn bộ tin trong 12 giờ vào 1 lần gọi AI duy nhất** (tối đa 2 batch nếu vượt 60 mục).
 - **Gợi ý hành động có điều kiện (`action_hint`):** AI đọc hồ sơ cá nhân của bạn trong `config/context_profile.txt` và **chỉ sinh gợi ý hành động** khi tin/việc làm liên quan trực tiếp đến công việc của bạn. Với tin công nghiệp chung, AI trả về `null` và hệ thống tự ẩn dòng gợi ý để bản tin luôn gọn sạch.
 - **Chịu lỗi độc lập (Fault-Tolerant):** Một trang bị lỗi mạng, đổi HTML hoặc giới hạn tần suất sẽ chỉ ghi cảnh báo rồi bỏ qua, không làm gián đoạn các nguồn còn lại.
@@ -87,7 +87,7 @@ daily-radar/
 
 | Thành phần | Nơi lấy miễn phí | Biến môi trường trong `.env` / GitHub Secrets |
 |---|---|---|
-| **Google Gemini (Chính)** | [Google AI Studio](https://aistudio.google.com/apikey) | `GEMINI_API_KEY` (mặc định dùng `gemini-2.5-flash`) |
+| **Google Gemini (Chính)** | [Google AI Studio](https://aistudio.google.com/apikey) | `GEMINI_API_KEY` (mặc định dùng `gemini-3.8-flash`) |
 | **Groq (Dự phòng 1)** | [Groq Console](https://console.groq.com/keys) | `GROQ_API_KEY` *(tùy chọn)* |
 | **OpenRouter (Dự phòng 2)** | [OpenRouter Keys](https://openrouter.ai/keys) | `OPENROUTER_API_KEY` *(tùy chọn, mặc định model `:free`)* |
 | **Discord Webhook** | Server Settings -> Integrations -> Webhooks | `DISCORD_WEBHOOK_URL` *(hoặc tách riêng `DISCORD_WEBHOOK_JOBS`, `DISCORD_WEBHOOK_AI`, `DISCORD_WEBHOOK_TECH`)* |

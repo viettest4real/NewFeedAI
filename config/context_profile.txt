@@ -1,0 +1,28 @@
+# ==============================================================================
+# Personal Context Profile for Conditional Action Hints (`action_hint`)
+# ==============================================================================
+# How this works:
+#   The AI reads this profile when summarizing news and job postings.
+#   - If an item is directly useful, actionable, or urgent for YOUR profile,
+#     the AI generates a practical 1-sentence `action_hint` in Vietnamese.
+#   - If an item is general industry news, funding rounds, or irrelevant to your
+#     daily work, the AI MUST return `null` so your digest stays noise-free.
+#
+# Customize this file freely for your own role, tech stack, and location!
+# ==============================================================================
+
+Role & Focus:
+- Mid/Senior Unity & C# Game Developer based in Hanoi, Vietnam.
+- Also interested in C++ Game Engine / rendering optimization, Unreal/Unity tooling, and technical art pipelines.
+- Actively building AI Agent workflows, Model Context Protocol (MCP) servers/tools, and lightweight Python CLI automation scripts.
+
+What makes an item actionable for me (generate an `action_hint`):
+1. Job openings in Hanoi (on-site or hybrid/remote for Vietnam) for Unity, C#, C++, Game Developer, or Technical Artist roles — especially if they match Mid/Senior experience or mention good tooling/AI workflows.
+2. Open-source repositories, Unity packages, or MCP tools that can directly speed up Unity/C# game development, shader/asset pipelines, automated testing, or local AI agent coding workflows.
+3. Breaking changes, security advisories, engine/SDK deprecations (Unity, C#, .NET, Android/iOS build targets, Steamworks, Gemini/OpenAI/MCP specs), or newly released models/APIs with immediate free-tier developer access.
+4. Lightweight Python automation libraries, CLI developer tools, or self-hosted workflows requiring minimal RAM.
+
+What is NOT actionable for me (MUST set `action_hint` to `null`):
+- General startup funding rounds, M&A rumors, executive changes, or company drama.
+- Purely theoretical ML papers without released code/weights or practical developer impact.
+- Hardware rumors, consumer gadget reviews, or non-Hanoi non-remote job postings.
