@@ -15,6 +15,10 @@
     "seen_at": "2026-11-26T07:38:08.150496+00:00",
     "url": "https://topdev.vn/detail-jobs/lap-trinh-vien-net-full-stack-developer-cong-ty-co-phan-dau-tu-phat-trien-va-chuyen-giao-cong-nghe-vina-2147003"
   },
+  "0a21c9c08ca7a2be": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
+  },
   "0b6b0c5834c054ca": {
     "seen_at": "2026-12-02T06:06:53.037690+00:00",
     "url": "https://huggingface.co/papers/2612.02084"
@@ -54,6 +58,10 @@
   "12ba9dedaf237129": {
     "seen_at": "2026-12-02T06:06:53.037690+00:00",
     "url": "https://adam.ci/train/goals-do-not-work"
+  },
+  "13833d51a95fc1aa": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://www.producthunt.com/products/rea-cloud"
   },
   "1d6ae11b044af6ad": {
     "seen_at": "2026-12-02T06:06:53.037690+00:00",
@@ -99,6 +107,10 @@
     "seen_at": "2026-12-01T00:42:59.910144+00:00",
     "url": "https://80.lv/articles/cool-girl-riding-the-subway-in-spider-verse-inspired-blender-animation"
   },
+  "366cb8ceb6d8049f": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://80.lv/articles/virginia-man-carjacked-a-lyft-driver-broke-into-2-homes-then-said-he-was-jason-duval"
+  },
   "3a2c478ed7fe7719": {
     "seen_at": "2026-12-02T06:06:53.037690+00:00",
     "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock"
@@ -122,6 +134,14 @@
   "47039b6f15b88294": {
     "seen_at": "2026-12-02T06:06:53.037690+00:00",
     "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network"
+  },
+  "484e4b7f9cf2a478": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials"
+  },
+  "4a0fd1ab16939d32": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://openmono.com/"
   },
   "4cb5023c07b7f074": {
     "seen_at": "2026-11-30T09:27:57.339735+00:00",
@@ -375,9 +395,21 @@
     "seen_at": "2026-11-30T09:27:57.339735+00:00",
     "url": "https://github.com/cathrynlavery/diagram-design"
   },
+  "9fe114407a53f7e2": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://github.com/Vinay-Umrethe/heretic"
+  },
+  "a093fd6ae7cfd47d": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://www.producthunt.com/products/phanera"
+  },
   "a181ded160f8f4e6": {
     "seen_at": "2026-11-30T14:28:24.019399+00:00",
     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people"
+  },
+  "a3afb3b912cba433": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://www.producthunt.com/products/offreel"
   },
   "a4d39acccb23486d": {
     "seen_at": "2026-12-01T00:42:59.910144+00:00",
@@ -430,6 +462,10 @@
   "bb047c710046aaa9": {
     "seen_at": "2026-12-01T00:42:59.910144+00:00",
     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+  },
+  "bb4a775fef8bb56a": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://www.producthunt.com/products/friday-work"
   },
   "bb4d51ef0c276bb1": {
     "seen_at": "2026-11-30T09:27:57.339735+00:00",
@@ -554,6 +590,10 @@
   "e83e3f33e3f554d7": {
     "seen_at": "2026-11-30T09:27:57.339735+00:00",
     "url": "https://arxiv.org/abs/2611.27425"
+  },
+  "e9d4642a1f7c3555": {
+    "seen_at": "2026-12-02T09:49:29.375307+00:00",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
   },
   "e9dbf459bd01dca3": {
     "seen_at": "2026-11-30T09:27:57.339735+00:00",
