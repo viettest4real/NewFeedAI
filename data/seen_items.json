@@ -3,17 +3,9 @@
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://github.com/commaai/openpilot"
   },
-  "006c7eeb54ff362f": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://github.com/MiniMax-AI/minimax-code"
-  },
   "01d3261e1aeab97f": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://news.ycombinator.com/item?id=50905886"
-  },
-  "024f6e2fc98ed8ef": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/star-wars-kotor-remake-finally-resurfaces-five-years-after-its-reveal"
   },
   "02592788b837243f": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
@@ -22,10 +14,6 @@
   "030cb47408f89350": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths"
-  },
-  "0386d86e596acc2d": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://github.com/zed-industries/gpui"
   },
   "04dd280685a49f89": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
@@ -55,17 +43,13 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones"
   },
-  "079d15c71d1b4385": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.producthunt.com/products/tavus"
-  },
   "07f52b38b49e4181": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
   },
-  "09527622a9832279": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
+  "08017e187d19092e": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants"
   },
   "0a064d942e1d6b8a": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -79,6 +63,10 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control"
   },
+  "0a905d67c53fb4e5": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/ubisoft-animator-shares-expression-test-for-rayman-legends-retold"
+  },
   "0ad04a6069de8de3": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://vn.linkedin.com/jobs/view/ha-noi-junior-game-test-at-lts-group-4502328973"
@@ -87,13 +75,17 @@
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory"
   },
-  "0bc835283dd7bf6f": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://nickalexander.org/attention-really-is-all-you-need.html"
+  "0c2f70b222ec0409": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
   },
   "0cffdf73664b84b1": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://80.lv/articles/consistency-beats-the-big-splash-7-years-of-charity-fundraising-in-games"
+  },
+  "0db5fdc0d09905b1": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/NVIDIA/physicsnemo"
   },
   "0edbd5169923e16e": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
@@ -123,6 +115,10 @@
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://cloud-lab-lovis.vercel.app"
   },
+  "123de42daabb5d67": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/k%E1%BB%B9-s%C6%B0-ph%E1%BA%A7n-m%E1%BB%81m-t%E1%BA%ADp-s%E1%BB%B1-at-vmt-holdings-4503950830"
+  },
   "12be5a024826a820": {
     "seen_at": "2026-12-18T03:20:39.521828+00:00",
     "url": "https://mistral.ai/news/mistral-5"
@@ -150,6 +146,10 @@
   "16f0ab5c3f4346e8": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m"
+  },
+  "174b9762978ab635": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://meet.hn"
   },
   "176dcb4adc6d4246": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -183,10 +183,6 @@
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026"
   },
-  "1b9a05374ad9c28b": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million"
-  },
   "1cf2121ae87bd13a": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling"
@@ -194,6 +190,10 @@
   "1dff474bfb30f170": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://arxiv.org/abs/2509.24372"
+  },
+  "1e62064cdf5d2246": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/education-program-manager-at-efekta-education-4487357175"
   },
   "1f335a3bea9e8981": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -223,17 +223,21 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer"
   },
-  "241186d9454508b3": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser"
+  "24c02d06d61d86a8": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/breakdown-creating-optimus-prime-awakening-3d-animated-short-film"
+  },
+  "259b49d0f833a9c1": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://hamel.dev/blog/posts/benchmarks"
+  },
+  "25fa2c51578a6902": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.producthunt.com/products/snap-by-brila"
   },
   "2619ce1c2c981c08": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://github.com/weave-os/router"
-  },
-  "276049784bdb83e3": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://huggingface.co/papers/2612.17172"
   },
   "27e88fcdd4c75603": {
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
@@ -243,13 +247,13 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech"
   },
-  "28401be77eab1a9a": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life"
-  },
   "2879cf6a3d3a5d6f": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips"
+  },
+  "28e9eb3ce9ae2c73": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.29238"
   },
   "28f3665c655eb5a0": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
@@ -271,13 +275,13 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://news.ycombinator.com/item?id=50854831"
   },
+  "2a26ba02543d4e69": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/web-casa/divemakeup"
+  },
   "2ae4826d00590771": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://portablemarkdown.com"
-  },
-  "2bc0335073584a70": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit"
   },
   "2bee64f6b591aed7": {
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
@@ -287,13 +291,13 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://www.producthunt.com/products/tabbit-3"
   },
+  "2ca036e1f9a5cd26": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+  },
   "2cc5eab13f08dcd3": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://github.com/openai/skills"
-  },
-  "2d1f3fe8d2c06861": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/bioshock-legacy-collection-surprise-launches-with-new-content-and-improvements"
   },
   "2d5691fa8074f856": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -315,17 +319,9 @@
     "seen_at": "2026-12-18T03:20:39.521828+00:00",
     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
   },
-  "2eadcf1bce9a922e": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://huggingface.co/papers/2612.16310"
-  },
   "2eb88bc994ad15e4": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://vn.linkedin.com/jobs/view/content-creator-ai-at-amobear-vietnam-4501648057"
-  },
-  "2eff0a45181ecbdf": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries"
   },
   "2f57bf61f3ea7bd0": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
@@ -335,9 +331,17 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine"
   },
+  "2f82b3b8565097a9": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/hanoi-founder-venture-founder-in-residence-at-apero-technologies-group-4502922348"
+  },
   "300e45c3aa4c8ab1": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://gemini.google/overview/agent"
+  },
+  "304dd26d5a389558": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/middle-embedded-developer-at-vti-4503969002"
   },
   "30b548169eeb9f9e": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
@@ -351,17 +355,13 @@
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
     "url": "https://news.ycombinator.com/item?id=50927814"
   },
-  "331b90ad74b24329": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+  "338be36e5eff5186": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-ch%C3%ADnh-ph%C3%A1t-tri%E1%BB%83n-ph%E1%BA%A7n-m%E1%BB%81m-4502084538"
   },
   "352ca3b33a6cdef9": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs"
-  },
-  "35e3e95202bcd3cf": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/it-takes-another-two-revealed-at-the-game-awards-coming-in-2028"
   },
   "361f547e69c98540": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -387,6 +387,14 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away"
   },
+  "37791492fad4c711": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology"
+  },
+  "37c9de3e368b9559": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/foundation-ai-director-at-vinrobotics-4503911971"
+  },
   "37dbb79e478160d6": {
     "seen_at": "2026-12-18T03:20:39.521828+00:00",
     "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
@@ -394,6 +402,10 @@
   "3816aedf3847929c": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+  },
+  "38ecc9cd9f7ba667": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/jonathanmuller/NoModem"
   },
   "3a7a824fa4f6d989": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -403,13 +415,13 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://github.com/BitterSecurity/Decepticon"
   },
-  "3ac70b86c0c6f108": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
-  },
   "3bbb5b0b0e962f08": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://vn.linkedin.com/jobs/view/account-executive-c%C3%B3-th%E1%BB%83-onboard-sau-t%E1%BA%BFt-at-funtap-games-4502359177"
+  },
+  "3c669079cef92ed0": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.29160"
   },
   "3c8b175517a2bd73": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -451,6 +463,10 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
   },
+  "42a2a7088754c3b0": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.28590"
+  },
   "43b88fb1576c0737": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
@@ -463,9 +479,9 @@
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch"
   },
-  "44fdc95ad3fb5874": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical"
+  "455fac982e70169e": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen"
   },
   "4560fc459e1ecaf7": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
@@ -491,6 +507,10 @@
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup"
   },
+  "496e24f305498e1d": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/anthropics/rattle"
+  },
   "49c16dfc293e8396": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://80.lv/articles/the-cozy-farming-sim-has-much-darker-side-than-you-d-expect"
@@ -502,6 +522,10 @@
   "4c75ea897300a009": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://80.lv/articles/how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5"
+  },
+  "4f07eea645524bc8": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/vllm-project/vllm-ascend"
   },
   "4f352acfe5e20c04": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
@@ -519,6 +543,10 @@
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://no-slop-ui.dev/"
   },
+  "5172becf4e3ac01f": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/head-of-corporate-legal-funtap-games-at-funtap-games-4503947574"
+  },
   "51e71ec9b1bafcd9": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada"
@@ -534,10 +562,6 @@
   "531c7968331cd567": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://github.com/danieldaeschle/rusty-teams"
-  },
-  "5324fadc3be8d02d": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
   },
   "539c7453a71e9e69": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
@@ -563,9 +587,17 @@
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://80.lv/articles/this-weird-god-game-lets-you-play-as-giant-hand"
   },
+  "573ae2ca66663672": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/data-analyst-middle-game-studio-at-right-talents-consulting-4502068015"
+  },
   "58803a4184c7fc3f": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster"
+  },
+  "59a3bc9939b05d6b": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2"
   },
   "5af4750106aa3e62": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
@@ -587,6 +619,10 @@
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
     "url": "https://windscribe.com/blog/windscribe-is-leaving-canada"
   },
+  "5dfcf1ed7e2b0eab": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/unitycatalog/unitycatalog"
+  },
   "5e3c5b7a4bf4c6cd": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://80.lv/articles/nintendo-is-cracking-down-on-eshop-slop-and-clones"
@@ -594,10 +630,6 @@
   "5f6f56d9fead80bc": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai"
-  },
-  "5fce3c914fe93bcc": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://github.com/koala73/worldmonitor"
   },
   "60b8ad9be12a8bae": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -614,6 +646,10 @@
   "614333b73b270126": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://www.producthunt.com/products/postmote"
+  },
+  "614f51a2a085a113": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.29408"
   },
   "61a2a0a667e5a8c8": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -647,10 +683,6 @@
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://www.producthunt.com/products/staysecure-2"
   },
-  "64f2a83b6da9abbf": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://jetgirl.art/bring-back-netbooks-please"
-  },
   "64f33908f5d54a6d": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold"
@@ -670,10 +702,6 @@
   "67fe973190c99d3b": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.producthunt.com/products/cra"
-  },
-  "684ebdb8fd80884d": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/bioshock-memento-mori-and-bioshock-remake-both-revealed-during-the-game-awards"
   },
   "68b5148ae6d0bb07": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -703,6 +731,10 @@
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://github.com/icsharpcode/ILSpy"
   },
+  "6b8acd2a1d0146d5": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research"
+  },
   "6c2b92caebcab4f9": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment"
@@ -710,6 +742,14 @@
   "6c6c4a065d2f4132": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://www.producthunt.com/products/hermes-4"
+  },
+  "6ccdf9afc37f2f4c": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/hinterland-revealed-the-blackfrost-the-long-dark-2-gameplay-trailer"
+  },
+  "6dbaaf2820c5bc2b": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option"
   },
   "6dee9d87e9d020e0": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
@@ -723,6 +763,14 @@
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://github.com/shiyu-coder/Kronos"
   },
+  "6ecc1b68a5af1a4d": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report"
+  },
+  "6f4683dd6ea1b78d": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.producthunt.com/products/cubicles-lol"
+  },
   "6fd5de6bea707356": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation"
@@ -730,10 +778,6 @@
   "706c871b252b9b07": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://github.com/ds-kimi/keytremor"
-  },
-  "71b135d99987d40e": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
   },
   "728f8ae3d1bd20e1": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
@@ -746,6 +790,10 @@
   "72fd60eaa4b6906e": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise"
+  },
+  "742a545ebc32d344": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://news.ycombinator.com/item?id=50950472"
   },
   "75ff4be922ef8944": {
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
@@ -766,10 +814,6 @@
   "78abf4bc5cc370ba": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://math.mit.edu/~drew/erh"
-  },
-  "78fa5e1c8ba022ca": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
   },
   "79bfbf879b5fd5b9": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
@@ -811,6 +855,10 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis"
   },
+  "7db6e3eed75ce504": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack"
+  },
   "7f251a2320ab82b5": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://www.producthunt.com/products/cloudflare"
@@ -827,6 +875,10 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://github.com/Significant-Gravitas/AutoGPT"
   },
+  "806498c14db02881": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.producthunt.com/products/findmeprofit"
+  },
   "80887b3652abfdb6": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space"
@@ -839,6 +891,10 @@
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://vn.linkedin.com/jobs/view/creative-marketing-specialist-at-skybull-gaming-studio-4502315558"
   },
+  "828f38ae33ef7541": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official"
+  },
   "839980f6f5bca4cf": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://80.lv/articles/explore-this-beautiful-the-witcher-inspired-fantasy-market-town-in-ue5"
@@ -846,6 +902,10 @@
   "840ed98cd8593962": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://news.ycombinator.com/item?id=50880426"
+  },
+  "8466f936cf34892e": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.28817"
   },
   "84fedbbac0ca6634": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -871,6 +931,10 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://80.lv/articles/how-to-implement-basic-shallow-water-simulation-in-unity"
   },
+  "87fba8b66f593daa": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.producthunt.com/products/radiq"
+  },
   "88e6bdc6f2d37ae6": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot"
@@ -895,6 +959,10 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://github.com/forcedotcom/sf-skills"
   },
+  "8cb38341a6679a81": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.29132"
+  },
   "8cb634bc3aad8b47": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man"
@@ -915,10 +983,6 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase"
   },
-  "8ebb679cf8c9a0df": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models"
-  },
   "8ee5afcb085f541c": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://github.com/abhinavxd/libredesk"
@@ -931,9 +995,9 @@
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://twitter.com/jcenters/status/2131159012800626885"
   },
-  "91d5170e7ab46327": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"
+  "91854a9effed7f1d": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/embedded-c%2B%2B-engineer-automotive-rtos-at-ekotek-4502914347"
   },
   "92166f5e6b0d0983": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
@@ -947,10 +1011,6 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://github.com/lostfnm/hotd0g"
   },
-  "92b77c6b7cdd4d0a": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://github.com/heroiclabs/nakama"
-  },
   "9388a1fad7bb8af4": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://80.lv/articles/divinity-s-first-live-gameplay-reveal-will-let-audience-make-big-decisions"
@@ -963,17 +1023,25 @@
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence"
   },
+  "96977996c6e8542c": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/hanoi-founder-in-residence-at-apero-technologies-group-4503965698"
+  },
   "979dbbf1889f1582": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://80.lv/articles/make-blender-animation-easier-with-these-free-tools"
+  },
+  "97abd732b7016de5": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/explore-caves-on-a-foreign-planet-in-this-mina-the-hollower-style-2d-survival-horror"
   },
   "97dcab4759c83fdb": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://github.com/langgenius/dify"
   },
-  "99899c1544d10c4d": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027"
+  "97e0d8768ebbffe7": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.producthunt.com/products/ulpaso-2"
   },
   "9a29b29d1efa4e9a": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
@@ -1003,9 +1071,13 @@
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time"
   },
-  "a4ab80caa1af117a": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says"
+  "a3f6699595a3c84f": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes"
+  },
+  "a435ee78e0d1c488": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure"
   },
   "a4d4f71028b390b8": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -1015,17 +1087,17 @@
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://opencode.ai/changelog/v2.6.0"
   },
+  "a539725cd9f33777": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/software-engineer-at-manpower-vietnam-4502089429"
+  },
   "a5831ffcc4141e67": {
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
     "url": "https://www.producthunt.com/products/google"
   },
-  "a65fd36d4b91c549": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/the-witcher-4-returns-at-the-game-awards-with-all-new-footage-coming-2028"
-  },
-  "a75e86f5118ab856": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights"
+  "a6956d85716c0f69": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/Leonxlnx/cinetic"
   },
   "a784a5303c5054c8": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -1063,6 +1135,18 @@
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
   },
+  "ace30183eba7961e": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://chalmovsky.com/posts/contabo"
+  },
+  "ad325d6bbd2b0dd0": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.producthunt.com/products/spitball"
+  },
+  "ad69fadf5ecda639": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma"
+  },
   "ad70d2d6cb67e651": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://ethanmarcotte.com/wrote/no-home"
@@ -1070,6 +1154,10 @@
   "aea44b7b0c024445": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://github.com/antoniaci/blackbird"
+  },
+  "afaf09e6c0434536": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/2d-inspired-3d-take-on-lilith-from-netflix-s-steps"
   },
   "b31bc1f3f2f222c2": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
@@ -1083,29 +1171,17 @@
     "seen_at": "2026-12-18T03:20:39.521828+00:00",
     "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company"
   },
-  "b5d4e8f8fad73591": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.ff.bio/ui/evangelion"
-  },
   "b61d368048f0f1e9": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://vn.linkedin.com/jobs/view/f30-game-writer-up-to-25m-net-%0A1%0A30-12-2026-at-falcon-game-studio-4502360881"
   },
-  "b6c161a7e49d25bb": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+  "b629c133b14fadb9": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://github.com/php/php-src"
   },
   "b8b267658974612a": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists"
-  },
-  "b970dce6060c2aeb": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9"
-  },
-  "ba083aa69a565bf6": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year"
   },
   "ba2f65fec6168e7a": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -1119,13 +1195,21 @@
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement"
   },
-  "bb9645338af05a83": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://huggingface.co/papers/2612.17346"
+  "bbc9f70e777a5d3f": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+  },
+  "bc3b7049edb44023": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://arxiv.org/abs/2612.26424"
   },
   "bd48a4f3622af70d": {
     "seen_at": "2026-12-17T03:58:08.983226+00:00",
     "url": "https://dev.meta.ai/models/muse-ember"
+  },
+  "bdbba28bb48c81eb": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://murugappan.com/long-live-annas-archive"
   },
   "beac06150c5c0f1d": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
@@ -1138,6 +1222,10 @@
   "beef767476532531": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  "bf83d1e74d9ff5ef": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://80.lv/articles/explore-afterlife-in-this-fear-hunger-like-gory-horror-jrpg"
   },
   "c246c7b30bfd0ae1": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
@@ -1183,6 +1271,10 @@
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down"
   },
+  "c727344dd68a0759": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/ikame-games-game-tester-at-ikame-global-4503976596"
+  },
   "c7faf1fe2db2f94c": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://github.com/gofiber/fiber"
@@ -1211,10 +1303,6 @@
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
     "url": "https://www.producthunt.com/products/caramel-2-3"
   },
-  "cbe038b6ddb6b814": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them"
-  },
   "cc3eedd955ecc928": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://github.com/KeygraphHQ/shannon"
@@ -1222,6 +1310,10 @@
   "cd45675b84163e4e": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura"
+  },
+  "cdad49cf9370fcc8": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
   },
   "cdb6bca226df9542": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -1239,13 +1331,13 @@
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://80.lv/articles/this-pixel-art-mystery-game-turns-greek-folklore-into-puzzles"
   },
-  "cfae9a26ea3d0793": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/the-game-awards-2026-winners-gta-6-takes-home-top-honors"
-  },
   "d1b2e82c44f78c76": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://www.producthunt.com/products/openai"
+  },
+  "d1b419e8d61b8436": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.29005"
   },
   "d1d50c1b2152b1e2": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
@@ -1254,10 +1346,6 @@
   "d1f9a4d63a0ec840": {
     "seen_at": "2026-12-15T09:12:45.092868+00:00",
     "url": "https://github.com/qbittorrent/qBittorrent"
-  },
-  "d22f7ad5f460b5df": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/powerful-impact-vfx-with-destruction-in-unreal-engine-5"
   },
   "d2d1c633889bee4a": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -1287,6 +1375,10 @@
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://github.com/saadkamal/opensky"
   },
+  "d7a9fa2c33f2e5a1": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis"
+  },
   "d7da047c1cfadf8e": {
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
@@ -1310,6 +1402,10 @@
   "db3f53a8e992a197": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
     "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process"
+  },
+  "db47c8f72a6ba7cc": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://huggingface.co/papers/2612.29072"
   },
   "db5c88ff5696f392": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -1387,10 +1483,6 @@
     "seen_at": "2026-12-18T03:20:39.521828+00:00",
     "url": "https://go.dev/doc/go1.28"
   },
-  "ebb595907c865128": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs"
-  },
   "ebdaebc3f1af2431": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://jo3-l.dev/posts/chonky-sdk"
@@ -1403,13 +1495,13 @@
     "seen_at": "2026-12-13T03:36:27.431377+00:00",
     "url": "https://github.com/NousResearch/hermes-agent"
   },
+  "ed2a2ffdb5b31993": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://carette.xyz/posts/money_vs_justice"
+  },
   "edb3a626875732de": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://github.com/affaan-m/ECC"
-  },
-  "edc02335add72530": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing"
   },
   "edf02c61e79383a2": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
@@ -1418,6 +1510,10 @@
   "ef5dddef6885005a": {
     "seen_at": "2026-12-14T02:59:17.484794+00:00",
     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+  },
+  "efa2b61d3ec57e16": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://vn.linkedin.com/jobs/view/ikame-games-game-tester-at-ikame-global-4502063607"
   },
   "efdd4e492c6d38f4": {
     "seen_at": "2026-12-12T04:50:57.751333+00:00",
@@ -1430,10 +1526,6 @@
   "f00b2799fda727fe": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work"
-  },
-  "f0faf20a7da9f107": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/bioshock-creator-ken-levine-s-judas-returns-at-the-game-awards-with-2027-release-date"
   },
   "f160a414290f32be": {
     "seen_at": "2026-12-18T03:20:39.521828+00:00",
@@ -1451,10 +1543,6 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://github.com/rfgplk/fibmalloc"
   },
-  "f3b98ebd5cc3efb0": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
-  },
   "f3f6dc27be455fcb": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://blog.comma.ai/openpilot1.0"
@@ -1463,6 +1551,10 @@
     "seen_at": "2026-12-18T03:20:39.521828+00:00",
     "url": "https://mojolang.org/releases/v1.3.0"
   },
+  "f62f6742c4d7df76": {
+    "seen_at": "2026-12-18T17:14:37.662539+00:00",
+    "url": "https://www.producthunt.com/products/vaultite"
+  },
   "f7f4a3d730b91283": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16"
@@ -1470,10 +1562,6 @@
   "f85819e9650cc76d": {
     "seen_at": "2026-12-16T20:40:12.851920+00:00",
     "url": "https://80.lv/articles/best-investigation-indie-games-to-play-if-you-like-golden-idol"
-  },
-  "f87567f9e0432397": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations"
   },
   "f8853664009c4926": {
     "seen_at": "2026-12-17T17:29:43.656027+00:00",
@@ -1519,20 +1607,8 @@
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026"
   },
-  "fe67140a42af0937": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/resident-evil-veronica-remake-finally-shows-first-look-at-gameplay-coming-fall-2027"
-  },
-  "fe96ec90290fc5ca": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://80.lv/articles/80-level-contest-win-steam-keys-for-whisper-mountain-outbreak-pixelated-co-op-survival-horror"
-  },
   "fec49a11119163b3": {
     "seen_at": "2026-12-16T05:27:48.044031+00:00",
     "url": "https://openintelligence.foundation/protect-open-models"
-  },
-  "ff5432ff1ab8b4d6": {
-    "seen_at": "2026-12-11T05:01:04.668710+00:00",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
   }
 }
